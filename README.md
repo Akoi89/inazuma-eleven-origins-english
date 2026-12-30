@@ -117,7 +117,7 @@ Thank you to the whole team for making it, and to AdriSylver for letting me publ
 
 **English version** by Akoi89. Where the mod keeps a line, name or voice from the first game, I used the official English release.
 
-The tooling was written with LLM assistance (Claude, through Claude Code). Claude translated the mod's new text from Spanish, using the official English wording where it existed. Gemini and Codex reviewed the text, and I corrected some lines myself. The words in the pictures were redrawn with scripts to match the mod's own lettering. I directed the work and decided what went in.
+The tooling was written with LLM assistance (Claude, through Claude Code). Claude translated the mod's new text from Spanish, using the official English wording where it existed. Gemini and Codex reviewed the text. I'm fluent in Spanish, and I corrected some lines myself. The words in the pictures were redrawn with scripts to match the mod's own lettering. I directed the work and decided what went in.
 
 ## Legal
 
