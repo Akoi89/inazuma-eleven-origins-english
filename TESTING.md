@@ -4,7 +4,7 @@ What has been checked on version 1.0 and what hasn't. Install steps are in the [
 
 ## Finished
 
-- **On a real console:** I played a match on my original 3DS with a DS Pico flashcart, with no crashes and nothing odd. That was an earlier test version. Since then, only some lines, names, item descriptions and two pictures have changed.
+- **On a real console:** on my original 3DS with a DS Pico flashcart, I've played the first battle of version 1.0. I also played a match on an earlier test version, with no crashes and nothing odd. Since then, only some lines, names, item descriptions and two pictures have changed.
 - **Version 1.0 on the melonDS emulator:**
   - a new game from the title screen: the opening, the first scene, walking around, saving, and loading that save again
   - the Rival Teams pages in the Player Binder
