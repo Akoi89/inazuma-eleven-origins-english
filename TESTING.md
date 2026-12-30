@@ -9,7 +9,7 @@ What has been checked on version 1.0 and what hasn't. Install steps are in the [
   - a new game from the title screen: the opening, the first scene, walking around, saving, and loading that save again
   - the Rival Teams pages in the Player Binder
   - a won battle with its results, and a match up to half time
-  - For the Player Binder and the matches I jumped to that point in the story. The new game was run just before the last two pictures were fixed.
+  - For the Player Binder and the matches I jumped to that point in the story. The new game was run just before the last two pictures were fixed, and the Rival Teams pages just before the last one.
 - **Earlier test versions, also in melonDS:**
   - the opening talk of chapters 2 to 10, box by box, with no Spanish, cut-off text or freezes
   - a full 11-a-side match, with the half time and full time results
