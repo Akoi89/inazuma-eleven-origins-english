@@ -74,7 +74,7 @@ Then check the result as in step 3. On Mac or Linux, open a terminal in the fold
 - **On a real console:** on my original 3DS with a DS Pico flashcart, I've played the first battle of version 1.0, and everything looked and sounded right. I also played a match on an earlier test version, with no crashes, and only some lines, names, item descriptions and two pictures have changed since.
 - **On the melonDS emulator:** on version 1.0 I checked a won battle and a match up to half time. The start of the game, saving and loading were checked just before the last two pictures were fixed. The start of every chapter, a full match, shops, scouting and the main menus were checked on earlier test versions.
 - **Not tested yet:** the whole game from start to finish, the ending in normal play, wireless features, a DS or DS Lite, and other flashcarts.
-- **The patch:** both forms of the English dump in the table below give the same finished file with xdelta. I also made the test version in Rom Patcher JS, from dump type 1, and the result was identical.
+- **The patch:** both forms of the English dump in the table below give the same finished file with xdelta. I also made version 1.0 in Rom Patcher JS, from dump type 1, and the result was identical.
 
 [TESTING.md](TESTING.md) has the details.
 

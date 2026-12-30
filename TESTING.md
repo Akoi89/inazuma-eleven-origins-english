@@ -16,7 +16,7 @@ What has been checked on version 1.0 and what hasn't. Install steps are in the [
   - shops, saving, loading, scouting, recruiting, formation, trading moves, the Player Binder, the Football Blog and the Wi-Fi setup
   - I opened many of these screens and scenes directly, instead of playing up to them.
 - **The files:** the finished game was taken apart again and compared with the Spanish version. A search through all the text found no Spanish left, and only the planned files differ.
-- **The patch:** both forms of the English dump give the same finished file with xdelta, and that file matches the hash in the [README](README.md#file-sizes-and-hashes). I also made the test version in Rom Patcher JS, from dump type 1, and the result was identical.
+- **The patch:** both forms of the English dump give the same finished file with xdelta, and that file matches the hash in the [README](README.md#file-sizes-and-hashes). I also made version 1.0 in Rom Patcher JS, from dump type 1, and the result was identical.
 
 ## Not finished
 
