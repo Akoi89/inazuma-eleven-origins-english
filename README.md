@@ -32,7 +32,7 @@ The [release notes](RELEASE_NOTES.md) sum up this version, and the [details page
 ## What you need
 
 - A full `.nds` dump (268,435,456 bytes, not trimmed to save space) of the **English** version of the first Inazuma Eleven for DS, the one sold in Europe, from your own cartridge. The Spanish cartridge and the 3DS eShop version won't work with this patch. If yours is in a zip, extract it first.
-- `Inazuma-Eleven-Origins-English-v1.0.xdelta` from the [latest release](https://github.com/Akoi89/inazuma-eleven-origins-english/releases/latest), about 24 MB.
+- `Inazuma-Eleven-Origins-English-v1.0.xdelta` from the [latest release](https://github.com/Akoi89/inazuma-eleven-origins-english/releases/latest), about 22.5 MB.
 - A computer with a web browser. [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) applies the patch, and there's nothing to install.
 - About 600 MB of free space while you patch.
 - A DS flashcart, or an emulator such as melonDS, to play it on.
@@ -52,7 +52,7 @@ If you'd rather use xdelta on your own computer for step 2, download [xdelta3](h
 .\xdelta3 -d -s "inazuma-english.nds" "Inazuma-Eleven-Origins-English-v1.0.xdelta" "origins-english.nds"
 ```
 
-Then check the result as in step 3. On Mac or Linux, open a terminal in the folder instead, and leave out the `.\` if xdelta3 is installed.
+Then check the result as in step 3. On Mac or Linux, open a terminal in the folder instead. Replace `.\xdelta3` with `xdelta3` if it's installed, or with `./xdelta3` if the program is in the folder.
 
 ## If something goes wrong
 
@@ -100,15 +100,18 @@ The two dumps only differ in a small area the game doesn't use, so either one is
 
 ## Credits
 
-**Inazuma Eleven Origins** is by AdriSylver (project leader) and their team, credited here as they are in the game:
+**Inazuma Eleven Origins** is by AdriSylver (project leader) and their team. These are the names in the game's staff roll. AdriSylver worked on most of these parts too.
 
 - Story: Keitaro
 - Maps: AndresCup, Cyber
-- Game settings: AndresCup, Migueleven
-- Art and artwork: Daniel, Helen
-- 3D models: NjordFroste, Tukaman, Alex, AtsuyaFroste
-- Sprites: Cyber, InaDark, Sxnc, Mr Golden
-- Testing: Sage
+- Kits: AndresCup, v1n1
+- Special moves: Migueleven, v1n1
+- Artwork: Daniel, JimenaTwins
+- 3D models: Alex 2103, AtsuyaFroste, Mika, Njord Froste, Omega, Tukaman
+- Sprites: Cyber, InaDark, Mr.Golden, Raypol, Sxnc
+- Opening and cutscenes: InaDark, TAMER
+- Modding support: AndresCup, Migueleven, Prince
+- Testing: Gaman, Raypol, Sagee
 
 Thank you to the whole team for making it, and to AdriSylver for letting me publish this as a single patch that includes the mod.
 
