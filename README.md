@@ -2,7 +2,7 @@
 
 Inazuma Eleven Origins is a Spanish fan-made game by AdriSylver and their team, built on the first Inazuma Eleven for Nintendo DS. It follows a young David Evans, a legendary goalkeeper in that game's history, through its own ten-chapter story with new players, teams and special moves.
 
-This patch contains the whole mod with its English translation, and is published with AdriSylver's permission.
+This patch contains the whole mod with its English translation, so you don't need the Spanish version first. It's published with AdriSylver's permission.
 
 **You need the English version of Inazuma Eleven for DS,** the one sold in Europe. The Spanish cartridge and the 3DS eShop version won't work with this patch.
 
@@ -55,7 +55,6 @@ Matches, stats, prices and maps are unchanged from the Spanish version. [DETAILS
 - About 600 MB of free space while you patch.
 - A DS flashcart, or an emulator such as melonDS.
 
-You don't need to download the Spanish version of the mod first.
 
 ## <a name="install"></a>Installation
 

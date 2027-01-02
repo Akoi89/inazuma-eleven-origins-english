@@ -9,7 +9,7 @@ What has been checked on version 1.0 and what hasn't. Installation steps are in 
 - I played the first battle in version 1.0. Everything looked and sounded right, and saving and loading worked.
 - On an earlier test version, I played a match with no crashes and nothing odd. Since then, only some lines, names, item descriptions and two graphics have changed.
 
-### Version 1.0 in the melonDS emulator
+### <a name="version-10-in-the-melonds-emulator"></a>Version 1.0 and the last test builds in melonDS
 
 - A new game from the title screen: the opening, the first scene, walking around, saving, and loading that save again
 - The Rival Teams pages in the Player Binder
